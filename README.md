@@ -1,1 +1,15 @@
-# favstar
+# Fav Star
+
+> Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This is a notice, not a licence term.
+
+A placeholder for Fav Star code. No code ships here yet.
+
+Our open source skills live in [ffs](https://github.com/arbx10/ffs) and [raicut-skills](https://github.com/arbx10/raicut-skills).
+
+## Credits
+
+Made by Raj Basu (Aparajit Basu).
+
+- LinkedIn: <https://www.linkedin.com/in/rajbasu>
+
+Free and open source, under the MIT licence. See [CREDITS.md](CREDITS.md).

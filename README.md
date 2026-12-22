@@ -4,7 +4,7 @@
 
 A placeholder for Fav Star code. No code ships here yet.
 
-Our open source skills live in [RANG](https://github.com/arbx10/RANG) and [RITI](https://github.com/arbx10/RITI).
+Our open source skills live in [RANG](https://github.com/arbx10/ffs) and [RITI](https://github.com/arbx10/raicut-skills).
 
 ## Credits
 

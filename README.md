@@ -1,10 +1,10 @@
-# Fav Star
+# TARA
 
 > Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This notice does not change the MIT licence.
 
 A placeholder for Fav Star code. No code ships here yet.
 
-Our open source skills live in [ffs](https://github.com/arbx10/ffs) and [raicut-skills](https://github.com/arbx10/raicut-skills).
+Our open source skills live in [RANG](https://github.com/arbx10/ffs) and [RITI](https://github.com/arbx10/raicut-skills).
 
 ## Credits
 

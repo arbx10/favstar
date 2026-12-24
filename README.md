@@ -2,7 +2,7 @@
 
 > Made for India, the USA, the UK, the EU, Singapore and Canada only. We do not offer it for use in any other place. We do not offer it for use in Quebec. This notice does not change the MIT licence.
 
-A placeholder for Fav Star code. No code ships here yet.
+A placeholder for Favstar code. No code ships here yet.
 
 Our open source skills live in [RANG](https://github.com/arbx10/ffs) and [RITI](https://github.com/arbx10/raicut-skills).
 
